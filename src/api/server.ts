@@ -109,5 +109,5 @@ app.get('/api/notifications/:userId', async (req, res) => {
 });
 
 app.listen(PORT, () => {
-    console.log(`🚀 Notification API is running on http://localhost:${PORT}`);
+    console.log(`Notification API is running on http://localhost:${PORT}`);
 });
